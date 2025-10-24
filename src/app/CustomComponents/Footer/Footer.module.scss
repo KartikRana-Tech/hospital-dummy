@@ -1,0 +1,388 @@
+.footer_parent {
+  background-color: #202942;
+  .content_holder {
+    padding: 30px 0;
+
+    .outter_main {
+      display: flex;
+      justify-content: space-between;
+
+      h5 {
+        font-size: 18px;
+        color: white;
+        font-weight: 600;
+        line-height: 27px;
+        margin: 0;
+      }
+
+      ul {
+        list-style-type: none;
+        padding: 0;
+        li {
+          display: flex;
+          align-items: center;
+          padding-bottom: 10px;
+          font-size: 15px;
+          font-weight: 400;
+          line-height: 22.5px;
+          color: #adb5bd;
+          gap: 8px;
+        }
+      }
+
+      .doctris_content {
+        width: 30%;
+        .footer_logo {
+        }
+
+        p {
+          font-size: 15px;
+          font-weight: 400;
+          line-height: 24px;
+          color: #adb5bd;
+        }
+      }
+
+      .company_container {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        h5 {
+          font-size: 18px;
+          color: white;
+        }
+      }
+
+      .department_container {
+      }
+
+      .contact_holder {
+        .email_div {
+          display: flex;
+          align-items: center;
+          gap: 10px;
+          color: #adb5bd;
+          padding-top: 19px;
+          .email_icon {
+          }
+
+          p {
+            margin: 0px;
+          }
+        }
+
+        .call_div {
+          display: flex;
+          align-items: center;
+          gap: 10px;
+          color: #adb5bd;
+          .call_icon {
+          }
+
+          p {
+          }
+        }
+
+        .social_icons {
+          display: flex;
+          color: #adb5bd;
+          gap: 10px;
+          align-items: center;
+        }
+      }
+    }
+
+    .terms_footer {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+
+      p {
+        font-size: 15px;
+        font-weight: 400;
+        line-height: 22.5px;
+        color: #adb5bd;
+      }
+
+      ul {
+        list-style-type: none;
+        padding: 0;
+        display: flex;
+        gap: 5px;
+        li {
+          display: flex;
+          align-items: center;
+          padding-bottom: 10px;
+          font-size: 15px;
+          font-weight: 400;
+          line-height: 22.5px;
+          color: #adb5bd;
+          gap: 8px;
+        }
+      }
+    }
+  }
+
+  @media (max-width: 768px) {
+    .content_holder {
+      width: 90%;
+      padding: 25px 0;
+
+      .outter_main {
+        display: flex;
+        justify-content: space-between;
+
+        h5 {
+          font-size: 16px;
+          color: white;
+          font-weight: 500;
+          line-height: 22px;
+          margin: 0;
+        }
+
+        ul {
+          list-style-type: none;
+          padding: 0;
+          li {
+            display: flex;
+            align-items: center;
+            padding-bottom: 10px;
+            font-size: 13px;
+            font-weight: 400;
+            line-height: 20px;
+            color: #adb5bd;
+            gap: 6px;
+          }
+        }
+
+        .doctris_content {
+          width: 28%;
+          .footer_logo {
+          }
+
+          p {
+            font-size: 13px;
+            font-weight: 400;
+            line-height: 20px;
+            color: #adb5bd;
+          }
+        }
+
+        .company_container {
+          display: flex;
+          flex-direction: column;
+          align-items: center;
+          h5 {
+            font-size: 16px;
+            color: white;
+          }
+        }
+
+        .department_container {
+        }
+
+        .contact_holder {
+          .email_div {
+            display: flex;
+            align-items: center;
+            gap: 6px;
+            color: #adb5bd;
+            padding-top: 13px;
+            .email_icon {
+            }
+
+            p {
+              margin: 0px;
+            }
+          }
+
+          .call_div {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            color: #adb5bd;
+            .call_icon {
+            }
+
+            p {
+            }
+          }
+
+          .social_icons {
+            display: flex;
+            color: #adb5bd;
+            gap: 10px;
+            align-items: center;
+          }
+        }
+      }
+
+      .terms_footer {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+
+        p {
+          font-size: 12px;
+          font-weight: 400;
+          line-height: 20px;
+          color: #adb5bd;
+        }
+
+        ul {
+          list-style-type: none;
+          padding: 0;
+          display: flex;
+          gap: 5px;
+          li {
+            display: flex;
+            align-items: center;
+            padding-bottom: 10px;
+            font-size: 13px;
+            font-weight: 400;
+            line-height: 20px;
+            color: #adb5bd;
+            gap: 8px;
+          }
+        }
+      }
+    }
+  }
+
+  @media (max-width: 320px) {
+    
+    .content_holder {
+      width: 100%;
+      padding: 20px 0px;
+
+      .outter_main {
+        display: flex;
+        flex-wrap: wrap;
+        padding: 15px;
+        width: 90%;
+        h5 {
+          font-size: 12px;
+          color: white;
+          font-weight: 500;
+          line-height: 20px;
+          margin: 0;
+        }
+
+        ul {
+          list-style-type: none;
+          padding: 0;
+          li {
+            display: flex;
+            align-items: center;
+            padding-bottom: 10px;
+            font-size: 12px;
+            font-weight: 400;
+            line-height: 20px;
+            color: #adb5bd;
+            gap: 4px;
+          }
+        }
+
+        .doctris_content {
+          display: flex;
+          flex-wrap: wrap;
+          width: 35%;
+          .footer_logo {
+            height: 29px;
+            width: 100px;
+
+            img {
+              height: 25px;
+              width: 80px;
+            }
+          }
+
+          p {
+            font-size: 12px;
+            font-weight: 400;
+            line-height: 20px;
+            color: #adb5bd;
+          }
+        }
+
+        .company_container {
+          display: flex;
+          flex-direction: column;
+          align-items: center;
+          h5 {
+            font-size: 13px;
+            color: white;
+          }
+        }
+
+        .department_container {
+        }
+
+        .contact_holder {
+          .email_div {
+            display: flex;
+            align-items: center;
+            gap: 5px;
+            color: #adb5bd;
+            padding-top: 13px;
+            .email_icon {
+            }
+
+            p {
+              margin: 0px;
+            }
+          }
+
+          .call_div {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            color: #adb5bd;
+            .call_icon {
+            }
+
+            p {
+            }
+          }
+
+          .social_icons {
+            display: flex;
+            color: #adb5bd;
+            gap: 10px;
+            align-items: center;
+          }
+        }
+      }
+
+      .terms_footer {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+
+        p {
+          font-size: 12px;
+          font-weight: 400;
+          line-height: 20px;
+          color: #adb5bd;
+        }
+
+        ul {
+          list-style-type: none;
+          padding: 0;
+          display: flex;
+          gap: 5px;
+          li {
+            display: flex;
+            align-items: center;
+            padding-bottom: 10px;
+            font-size: 13px;
+            font-weight: 400;
+            line-height: 20px;
+            color: #adb5bd;
+            gap: 8px;
+          }
+        }
+      }
+    }
+  }
+}

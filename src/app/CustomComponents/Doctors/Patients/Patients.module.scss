@@ -1,0 +1,90 @@
+.main_parent {
+  padding: 0 12px;
+  flex: 1;
+
+  .patient_card {
+    width: 100%;
+    display: grid;
+    grid-template-columns: repeat(4, 2fr);
+    gap: 40px;
+    padding: 0 12px;
+    .card_hold {
+      box-shadow: 0 0 3px #3c485826;
+      padding: 24px;
+      .patient_img {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        img {
+          border-radius: 50px;
+        }
+        .more_btn {
+          display: flex;
+          align-items: center;
+          button {
+            background-color: #396cf01a;
+            border-radius: 50px;
+            border: none;
+            padding: 5px 8px;
+            font-size: 16px;
+            font-weight: 800;
+            box-shadow: 0 0 3px #395cf0;
+            color: #395cf0;
+            transition: all ease-in-out 0.4s;
+            &:hover {
+              cursor: pointer;
+              background-color: #395cf0;
+              color: white;
+            }
+          }
+        }
+      }
+
+      .patient_bio {
+        display: flex;
+        flex-direction: column;
+        margin: 5px 0 15px 0;
+      }
+
+      .patient_name {
+        color: #212529;
+        font-size: 15px;
+        font-weight: 600;
+        line-height: 22.5px;
+      }
+      p {
+        color: #8492a6;
+        font-size: 15px;
+        font-weight: 400;
+        line-height: 22.5px;
+        margin: 5px 0 0 0;
+      }
+      .span_item {
+        color: #212529;
+      }
+      .span_id {
+        color: #8492a6;
+      }
+    }
+  }
+
+  @media (max-width: 768px) {
+    .patient_card {
+      width: 100%;
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 20px;
+      padding: 0 12px;
+    }
+
+    @media (max-width: 768px) {
+      .patient_card {
+        width: 90%;
+        display: grid;
+        grid-template-columns: repeat(1, 1fr);
+        gap: 20px;
+        padding: 0 12px;
+      }
+    }
+  }
+}

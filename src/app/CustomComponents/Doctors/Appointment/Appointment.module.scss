@@ -1,0 +1,413 @@
+.main_holder {
+  display: flex;
+  width: 100%;
+
+  .sec_parent {
+    padding: 0 12px;
+    flex: 1;
+    width: 100%;
+    .appointment_heading {
+      width: 100%;
+      .heading_holder {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+
+        h2 {
+          font-size: 18px;
+          font-weight: 600;
+          line-height: 27px;
+        }
+
+        .buttons_holder {
+          select {
+            text-align: center;
+            font-size: 15px;
+            padding: 6px;
+            border: 2px solid #e5e5e5;
+            margin-right: 15px;
+            border-radius: 5px;
+          }
+
+          button {
+            font-size: 15px;
+            background-color: #396cf0;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            padding: 12px 20px;
+          }
+        }
+      }
+    }
+
+    .table_container {
+      width: 100%;
+      table {
+        border: 1px solid #e5e5e5;
+        width: 100%;
+        th {
+          font-size: 15px;
+          color: #212529;
+          padding: 16px;
+          border-bottom: 1px solid #e5e5e5;
+
+          tr {
+          }
+        }
+
+        tbody {
+          .image_div {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+          }
+
+          tr {
+            td {
+              color: #212529;
+              margin: 0px 0px 0px 8px;
+              padding: 16px;
+              border-bottom: 1px solid #e5e5e5;
+
+              img {
+                border-radius: 50px;
+                box-shadow: 2px 2px 5px rgba(0, 0, 0, 0.5);
+              }
+
+              .function_holder {
+                display: flex;
+                align-items: center;
+                gap: 10px;
+
+                .function_icons {
+                  box-shadow: 2px 2px 5px rgba(0, 0, 0, 0.5);
+                  background-color: #396cf01a;
+                  color: #396cf0;
+                  border-radius: 50px;
+                  padding: 8px;
+                  display: flex;
+                  align-items: center;
+                  transition: all ease-in-out 0.3s;
+                  &:hover {
+                    cursor: pointer;
+                    background-color: #396cf0;
+                    color: white;
+                  }
+                }
+
+                .function_confirm {
+                  display: flex;
+                  align-items: center;
+                  box-shadow: 2px 2px 5px rgba(0, 0, 0, 0.5);
+                  background-color: #53c7971a;
+                  color: #23875d8f;
+                  border-radius: 50px;
+
+                  padding: 8px;
+
+                  transition: all ease-in-out 0.3s;
+                  &:hover {
+                    cursor: pointer;
+                    background-color: #16a76b8f;
+                    color: white;
+                  }
+                }
+
+                .function_delete {
+                  display: flex;
+                  align-items: center;
+                  background-color: #f0735a1a;
+                  color: #dc381864;
+                  box-shadow: 2px 2px 5px rgba(0, 0, 0, 0.5);
+                  border-radius: 50px;
+                  padding: 8px;
+                  transition: all ease-in-out 0.3s;
+                  &:hover {
+                    cursor: pointer;
+                    background-color: #ff8269c9;
+                    color: white;
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+  @media (max-width: 768px) {
+    display: contents;
+    .sec_parent {
+      padding: 0 12px;
+      flex: 1;
+      .appointment_heading {
+        .heading_holder {
+          display: flex;
+          justify-content: space-between;
+          align-items: center;
+
+          h2 {
+            font-size: 18px;
+            font-weight: 600;
+            line-height: 27px;
+          }
+
+          .buttons_holder {
+            select {
+              text-align: center;
+              font-size: 15px;
+              padding: 6px;
+              border: 2px solid #e5e5e5;
+              margin-right: 15px;
+              border-radius: 5px;
+            }
+
+            button {
+              font-size: 15px;
+              background-color: #396cf0;
+              color: white;
+              border: none;
+              border-radius: 5px;
+              padding: 12px 20px;
+            }
+          }
+        }
+      }
+
+      .table_container {
+        width: 100%;
+        overflow: auto;
+        table {
+          border: 1px solid #e5e5e5;
+
+          th {
+            font-size: 15px;
+            color: #212529;
+            padding: 16px;
+            border-bottom: 1px solid #e5e5e5;
+
+            tr {
+            }
+          }
+
+          tbody {
+            .image_div {
+              display: flex;
+              align-items: center;
+              gap: 12px;
+            }
+
+            tr {
+              td {
+                color: #212529;
+                margin: 0px 0px 0px 8px;
+                padding: 16px;
+                border-bottom: 1px solid #e5e5e5;
+
+                img {
+                  border-radius: 50px;
+                  box-shadow: 2px 2px 5px rgba(0, 0, 0, 0.5);
+                }
+
+                .function_holder {
+                  display: flex;
+                  align-items: center;
+                  gap: 10px;
+
+                  .function_icons {
+                    box-shadow: 2px 2px 5px rgba(0, 0, 0, 0.5);
+                    background-color: #396cf01a;
+                    color: #396cf0;
+                    border-radius: 50px;
+                    padding: 8px;
+                    display: flex;
+                    align-items: center;
+                    transition: all ease-in-out 0.3s;
+                    &:hover {
+                      cursor: pointer;
+                      background-color: #396cf0;
+                      color: white;
+                    }
+                  }
+
+                  .function_confirm {
+                    display: flex;
+                    align-items: center;
+                    box-shadow: 2px 2px 5px rgba(0, 0, 0, 0.5);
+                    background-color: #53c7971a;
+                    color: #23875d8f;
+                    border-radius: 50px;
+
+                    padding: 8px;
+
+                    transition: all ease-in-out 0.3s;
+                    &:hover {
+                      cursor: pointer;
+                      background-color: #16a76b8f;
+                      color: white;
+                    }
+                  }
+
+                  .function_delete {
+                    display: flex;
+                    align-items: center;
+                    background-color: #f0735a1a;
+                    color: #dc381864;
+                    box-shadow: 2px 2px 5px rgba(0, 0, 0, 0.5);
+                    border-radius: 50px;
+                    padding: 8px;
+                    transition: all ease-in-out 0.3s;
+                    &:hover {
+                      cursor: pointer;
+                      background-color: #ff8269c9;
+                      color: white;
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+
+  @media (max-width: 320px) {
+    display: contents;
+    .sec_parent {
+      width: 295px;
+      padding: 0 12px;
+      .appointment_heading {
+        .heading_holder {
+          display: flex;
+          justify-content: space-between;
+          align-items: center;
+          flex-direction: column;
+
+          h2 {
+            font-size: 18px;
+            font-weight: 600;
+            line-height: 27px;
+          }
+
+          .buttons_holder {
+            select {
+              text-align: center;
+              font-size: 15px;
+              padding: 6px;
+              border: 2px solid #e5e5e5;
+              margin-right: 15px;
+              border-radius: 5px;
+            }
+
+            button {
+              font-size: 15px;
+              background-color: #396cf0;
+              color: white;
+              border: none;
+              border-radius: 5px;
+              padding: 12px 20px;
+            }
+          }
+        }
+      }
+
+      .table_container {
+        width: 100%;
+        overflow: auto;
+        table {
+          border: 1px solid #e5e5e5;
+
+          th {
+            font-size: 15px;
+            color: #212529;
+            padding: 16px;
+            border-bottom: 1px solid #e5e5e5;
+
+            tr {
+            }
+          }
+
+          tbody {
+            .image_div {
+              display: flex;
+              align-items: center;
+              gap: 12px;
+            }
+
+            tr {
+              td {
+                color: #212529;
+                margin: 0px 0px 0px 8px;
+                padding: 16px;
+                border-bottom: 1px solid #e5e5e5;
+
+                img {
+                  border-radius: 50px;
+                  box-shadow: 2px 2px 5px rgba(0, 0, 0, 0.5);
+                }
+
+                .function_holder {
+                  display: flex;
+                  align-items: center;
+                  gap: 10px;
+
+                  .function_icons {
+                    box-shadow: 2px 2px 5px rgba(0, 0, 0, 0.5);
+                    background-color: #396cf01a;
+                    color: #396cf0;
+                    border-radius: 50px;
+                    padding: 8px;
+                    display: flex;
+                    align-items: center;
+                    transition: all ease-in-out 0.3s;
+                    &:hover {
+                      cursor: pointer;
+                      background-color: #396cf0;
+                      color: white;
+                    }
+                  }
+
+                  .function_confirm {
+                    display: flex;
+                    align-items: center;
+                    box-shadow: 2px 2px 5px rgba(0, 0, 0, 0.5);
+                    background-color: #53c7971a;
+                    color: #23875d8f;
+                    border-radius: 50px;
+
+                    padding: 8px;
+
+                    transition: all ease-in-out 0.3s;
+                    &:hover {
+                      cursor: pointer;
+                      background-color: #16a76b8f;
+                      color: white;
+                    }
+                  }
+
+                  .function_delete {
+                    display: flex;
+                    align-items: center;
+                    background-color: #f0735a1a;
+                    color: #dc381864;
+                    box-shadow: 2px 2px 5px rgba(0, 0, 0, 0.5);
+                    border-radius: 50px;
+                    padding: 8px;
+                    transition: all ease-in-out 0.3s;
+                    &:hover {
+                      cursor: pointer;
+                      background-color: #ff8269c9;
+                      color: white;
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

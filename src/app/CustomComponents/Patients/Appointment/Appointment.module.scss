@@ -1,0 +1,509 @@
+.parent_div {
+  .outter_main {
+    .content_heading {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      h3 {
+        font-size: 28px;
+        color: #212529;
+        margin: 0 0 24px 0;
+        font-weight: 600;
+        letter-spacing: 0.5px;
+        line-height: 42px;
+      }
+
+      p {
+        font-size: 15px;
+        color: #8492a6;
+        font-weight: 400;
+        line-height: 24px;
+        text-align: center;
+      }
+
+      ul {
+        display: flex;
+        list-style: none;
+        gap: 20px;
+        li {
+          font-size: 12px;
+        }
+      }
+    }
+    .list_holder {
+      border: 1px solid #e5e5e5;
+      width: 65%;
+      margin: 0 auto;
+
+      .list_summary {
+        box-shadow: 0 2px 6px rgba(0, 0, 0, 0.08);
+        ul {
+          padding: 0;
+          margin: 0;
+          display: flex;
+          justify-content: space-between;
+          list-style-type: none;
+          li {
+            padding: 10px;
+            width: 100%;
+            text-align: center;
+            h5 {
+              font-size: 18px;
+              font-weight: 600;
+              line-height: 27px;
+              margin: 0;
+            }
+
+            &:hover {
+              cursor: pointer;
+            }
+
+            &.active {
+              background-color: #396cf0;
+              color: white;
+            }
+          }
+        }
+      }
+
+      .clinic_summary {
+        .appointment_form {
+          display: flex;
+          flex-direction: column;
+          gap: 15px;
+          padding: 24px;
+
+          label {
+            font-size: 15px;
+            color: #212529;
+            font-weight: 500;
+            line-height: 22.5px;
+            display: block;
+            margin: 0px 0px 8px 0px;
+          }
+
+          input,
+          select {
+            border: 1px solid #e5e5e5;
+            border-radius: 5px;
+            font-size: 14px;
+            background-color: #ffffff;
+            padding: 6px 12px;
+            margin: 0px 0px 8px 0px;
+            display: block;
+          }
+          .name_field {
+            display: flex;
+            flex-direction: column;
+            gap: 5px;
+          }
+          .inputField {
+            display: flex;
+            flex-direction: column;
+            width: 50%;
+          }
+          .dropdowns {
+            display: flex;
+            gap: 15px;
+            div {
+              width: 50%;
+              select {
+                width: 100%;
+              }
+            }
+          }
+          .flexdivs {
+            display: flex;
+            gap: 10px;
+          }
+          .cmnt_box {
+            display: flex;
+            flex-direction: column;
+            textarea {
+              border: 1px solid #e5e5e5;
+              height: 100px;
+              border-radius: 5px;
+              font-size: 14px;
+              background-color: #ffffff;
+              padding: 10px 12px;
+
+              margin: 0px 0px 8px 0px;
+            }
+          }
+          .btn_box {
+            padding: 0px 12px;
+            display: flex;
+            flex-direction: column;
+            margin: 0 0 16px 0;
+            button {
+              border-radius: 5px;
+              border: none;
+              font-size: 15px;
+              font-weight: 500;
+              padding: 10px 20px;
+              background-color: #396cf0;
+              border: 1px solid #396cf0;
+              color: #ffffff;
+
+              &:hover {
+                cursor: pointer;
+                color: #396cf0;
+                background-color: #ffffff;
+                border: 1px solid #396cf0;
+              }
+            }
+          }
+        }
+      }
+
+      .online_summary {
+        .appointment_form {
+          display: flex;
+          flex-direction: column;
+          gap: 15px;
+          padding: 24px;
+
+          label {
+            font-size: 15px;
+            color: #212529;
+            font-weight: 500;
+            line-height: 22.5px;
+            display: block;
+            margin: 0px 0px 8px 0px;
+          }
+
+          input,
+          select {
+            border: 1px solid #e5e5e5;
+            border-radius: 5px;
+            font-size: 14px;
+            background-color: #ffffff;
+            padding: 6px 12px;
+            margin: 0px 0px 8px 0px;
+            display: block;
+          }
+          .name_field {
+            display: flex;
+            flex-direction: column;
+            gap: 5px;
+          }
+          .inputField {
+            display: flex;
+            flex-direction: column;
+            width: 50%;
+          }
+          .dropdowns {
+            display: flex;
+            gap: 15px;
+            div {
+              width: 50%;
+              select {
+                width: 100%;
+              }
+            }
+          }
+          .flexdivs {
+            display: flex;
+            gap: 10px;
+          }
+          .cmnt_box {
+            display: flex;
+            flex-direction: column;
+            textarea {
+              border: 1px solid #e5e5e5;
+              height: 100px;
+              border-radius: 5px;
+              font-size: 14px;
+              background-color: #ffffff;
+              padding: 10px 12px;
+
+              margin: 0px 0px 8px 0px;
+            }
+          }
+          .btn_box {
+            padding: 0px 12px;
+            display: flex;
+            flex-direction: column;
+            margin: 0 0 16px 0;
+            button {
+              border-radius: 5px;
+              border: none;
+              font-size: 15px;
+              font-weight: 500;
+              padding: 10px 20px;
+              background-color: #396cf0;
+              border: 1px solid #396cf0;
+              color: #ffffff;
+
+              &:hover {
+                cursor: pointer;
+                color: #396cf0;
+                background-color: #ffffff;
+                border: 1px solid #396cf0;
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+
+  @media (max-width: 768px) {
+    width: auto;
+
+    @media (max-width: 320px) {
+      width: auto;
+
+      .outter_main {
+        .content_heading {
+          display: flex;
+          width: 90%;
+          margin: 20px auto;
+          flex-direction: column;
+          align-items: center;
+          h3 {
+            font-size: 28px;
+            color: #212529;
+            margin: 0 0 24px 0;
+            font-weight: 600;
+            letter-spacing: 0.5px;
+            line-height: 42px;
+          }
+
+          p {
+            font-size: 15px;
+            color: #8492a6;
+            font-weight: 400;
+            line-height: 24px;
+            text-align: center;
+          }
+
+          ul {
+            display: flex;
+            list-style: none;
+            gap: 20px;
+            li {
+              font-size: 12px;
+            }
+          }
+        }
+        .list_holder {
+          border: 1px solid #e5e5e5;
+          width: auto;
+          margin: 0 auto;
+          padding: 5px;
+          .list_summary {
+            box-shadow: 0 2px 6px rgba(0, 0, 0, 0.08);
+            ul {
+              padding: 0;
+              margin: 0;
+              display: flex;
+              justify-content: space-between;
+              list-style-type: none;
+              li {
+                padding: 10px;
+                width: 100%;
+                text-align: center;
+                h5 {
+                  font-size: 18px;
+                  font-weight: 600;
+                  line-height: 27px;
+                  margin: 0;
+                }
+
+                &:hover {
+                  cursor: pointer;
+                }
+
+                &.active {
+                  background-color: #396cf0;
+                  color: white;
+                }
+              }
+            }
+          }
+
+          .clinic_summary {
+            .appointment_form {
+              display: flex;
+              flex-direction: column;
+              gap: 15px;
+              padding: 15px;
+
+              label {
+                font-size: 15px;
+                color: #212529;
+                font-weight: 500;
+                line-height: 22.5px;
+                display: block;
+                margin: 0px 0px 8px 0px;
+              }
+
+              input,
+              select {
+                border: 1px solid #e5e5e5;
+                border-radius: 5px;
+                font-size: 14px;
+                background-color: #ffffff;
+                padding: 6px 12px;
+                margin: 0px 0px 8px 0px;
+                display: block;
+              }
+              .name_field {
+                display: flex;
+                flex-direction: column;
+                gap: 5px;
+              }
+              .inputField {
+                display: flex;
+                flex-direction: column;
+                width: 50%;
+              }
+              .dropdowns {
+                display: flex;
+                gap: 15px;
+                div {
+                  width: 50%;
+                  select {
+                    width: 100%;
+                  }
+                }
+              }
+              .flexdivs {
+                display: flex;
+                gap: 10px;
+              }
+              .cmnt_box {
+                display: flex;
+                flex-direction: column;
+                textarea {
+                  border: 1px solid #e5e5e5;
+                  height: 100px;
+                  border-radius: 5px;
+                  font-size: 14px;
+                  background-color: #ffffff;
+                  padding: 10px 12px;
+
+                  margin: 0px 0px 8px 0px;
+                }
+              }
+              .btn_box {
+                padding: 0px 12px;
+                display: flex;
+                flex-direction: column;
+                margin: 0 0 16px 0;
+                button {
+                  border-radius: 5px;
+                  border: none;
+                  font-size: 15px;
+                  font-weight: 500;
+                  padding: 10px 20px;
+                  background-color: #396cf0;
+                  border: 1px solid #396cf0;
+                  color: #ffffff;
+
+                  &:hover {
+                    cursor: pointer;
+                    color: #396cf0;
+                    background-color: #ffffff;
+                    border: 1px solid #396cf0;
+                  }
+                }
+              }
+            }
+          }
+
+          .online_summary {
+            .appointment_form {
+              display: flex;
+              flex-direction: column;
+              gap: 15px;
+              padding: 24px;
+
+              label {
+                font-size: 15px;
+                color: #212529;
+                font-weight: 500;
+                line-height: 22.5px;
+                display: block;
+                margin: 0px 0px 8px 0px;
+              }
+
+              input,
+              select {
+                border: 1px solid #e5e5e5;
+                border-radius: 5px;
+                font-size: 14px;
+                background-color: #ffffff;
+                padding: 6px 12px;
+                margin: 0px 0px 8px 0px;
+                display: block;
+              }
+              .name_field {
+                display: flex;
+                flex-direction: column;
+                gap: 5px;
+              }
+              .inputField {
+                display: flex;
+                flex-direction: column;
+                width: 50%;
+              }
+              .dropdowns {
+                display: flex;
+                gap: 15px;
+                div {
+                  width: 50%;
+                  select {
+                    width: 100%;
+                  }
+                }
+              }
+              .flexdivs {
+                display: flex;
+                gap: 10px;
+              }
+              .cmnt_box {
+                display: flex;
+                flex-direction: column;
+                textarea {
+                  border: 1px solid #e5e5e5;
+                  height: 100px;
+                  border-radius: 5px;
+                  font-size: 14px;
+                  background-color: #ffffff;
+                  padding: 10px 12px;
+
+                  margin: 0px 0px 8px 0px;
+                }
+              }
+              .btn_box {
+                padding: 0px 12px;
+                display: flex;
+                flex-direction: column;
+                margin: 0 0 16px 0;
+                button {
+                  border-radius: 5px;
+                  border: none;
+                  font-size: 15px;
+                  font-weight: 500;
+                  padding: 10px 20px;
+                  background-color: #396cf0;
+                  border: 1px solid #396cf0;
+                  color: #ffffff;
+
+                  &:hover {
+                    cursor: pointer;
+                    color: #396cf0;
+                    background-color: #ffffff;
+                    border: 1px solid #396cf0;
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}
